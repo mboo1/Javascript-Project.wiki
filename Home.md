@@ -12,7 +12,7 @@ This project will be a top-down 2D shooter game in the vein of Raptor: Call of t
 * Game will feature sprites, scrolling background, sound effects, and music.
 * Game will track player score.
 
-![](https://imgur.com/PUeJnQ5)
+![](https://i.imgur.com/PUeJnQ5.png)
 
 **Technologies**
 
