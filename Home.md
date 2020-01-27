@@ -5,19 +5,19 @@ Top-down 2D Game
 
 This project will be a top-down 2D shooter game in the vein of Raptor: Call of the Shadows (https://en.wikipedia.org/wiki/Raptor:_Call_of_the_Shadows).
 
-MVPS
+**MVPS**
 
 * Player will be able to maneuver craft using WASD keyboard controls and fire weapon on keypress.
 * Destructible enemies will spawn at top of screen and attack player.
 * Game will feature sprites, scrolling background, sound effects, and music.
 * Game will track player score.
 
-Technologies
+**Technologies**
 
 * Vanilla Javascript for game logic
 * Canvas.js and HTML for game rendering
 
-Implementation Timeline
+**Implementation Timeline**
 
 **Day 1:** Set up entry file, webpack, modules, and Canvas.js.  Be able to render something on screen and understand basics of Canvas.
 
